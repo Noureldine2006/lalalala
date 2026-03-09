@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+nav {
+    position: fixed;
+    width: 100%;
+    padding: 20px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+.logo {
+    color: #ff305b;
+    font-size: 26px;
+    font-weight:700;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+nav ul li a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    
+}
+nav ul li a:hover {
+    color: #ff305b;
+}
+.hero {
+    height: 100vh;
+    background: url("https://routeegy.github.io/Fokir/img/header.jpeg") center/cover no-repeat;;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.75);
+}
+.hero-content {;
+    z-index: 1;
+}
+
+.hero-content h1 {
+    font-size: 70px;
+    font-weight: 700;
+    color: #ff305b;
+    margin: 20px 0;
+}
+.hero-content p {
+    font-size: 26px;
+    font-weight: 300;
+}
+@keyframes blink {
+    0% { border-color: rgb(255, 255, 255); }
+    50% { border-color: transparent; }
+    100% { border-color: rgb(255, 255, 255); }
+}
+@media (max-width: 768px) {
+    nav {
+        padding: 20px;
+    }
